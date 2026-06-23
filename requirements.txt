@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+chromadb
+sentence-transformers
+tiktoken
+plotly
+python-dotenv
